@@ -1,0 +1,13 @@
+server:
+  port: ${PORT:8080}
+  tomcat:
+    threads:
+      max: 200
+      min-spare: 20
+
+spring:
+  application:
+    name: demo
+  jackson:
+    deserialization:
+      fail-on-unknown-properties: false
